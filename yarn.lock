@@ -4647,13 +4647,12 @@ readable-stream@^2.0.0, readable-stream@^2.2.2, readable-stream@^2.3.5, readable
     string_decoder "~1.1.1"
     util-deprecate "~1.0.1"
 
-recharts@^3.11.1:
-  version "3.11.1"
-  resolved "https://registry.yarnpkg.com/recharts/-/recharts-3.11.1.tgz#d5c4012c034e59c79db057c41222fa89d3c0092b"
-  integrity sha512-3XYqpdvpOYRDbi6NUMUEStTRXLmSmw9GJ/cp3xGbACLt+0PEa5CnWfg5Wi4VN7YLtVA5/hJiIhNPoxntWaTY/g==
+recharts@^3.11.3:
+  version "3.11.3"
+  resolved "https://registry.yarnpkg.com/recharts/-/recharts-3.11.3.tgz#61c3f4da5d0aa849f369f6f06d191cb4bd35d744"
+  integrity sha512-W/ofl60Bw7Catpq1RkAHqHTbYCddYj4zDno/ay4HOy4vYd3rvD+RmwFifNbs3XaU5s8Exbv2w5iLERBeCCrLeQ==
   dependencies:
     "@reduxjs/toolkit" "^1.9.0 || 2.x.x"
-    clsx "^2.1.1"
     decimal.js-light "^2.5.1"
     es-toolkit "^1.39.3"
     eventemitter3 "^5.0.1"
@@ -4662,7 +4661,7 @@ recharts@^3.11.1:
     reselect "5.2.0"
     tiny-invariant "^1.3.3"
     use-sync-external-store "^1.2.2"
-    victory-vendor "^37.0.2"
+    victory-vendor "^38.1.1"
 
 redux-thunk@^3.1.0:
   version "3.1.0"
@@ -5508,10 +5507,10 @@ v8-compile-cache-lib@^3.0.1:
   resolved "https://registry.yarnpkg.com/v8-compile-cache-lib/-/v8-compile-cache-lib-3.0.1.tgz#6336e8d71965cb3d35a1bbb7868445a7c05264bf"
   integrity sha512-wa7YjyUGfNZngI/vtK0UHAN+lgDCxBPCylVXGp0zu59Fz5aiGtNXaq3DhIov063MorB+VfufLh3JlF2KdTK3xg==
 
-victory-vendor@^37.0.2:
-  version "37.3.6"
-  resolved "https://registry.yarnpkg.com/victory-vendor/-/victory-vendor-37.3.6.tgz#401ac4b029a0b3d33e0cba8e8a1d765c487254da"
-  integrity sha512-SbPDPdDBYp+5MJHhBCAyI7wKM3d5ivekigc2Dk2s7pgbZ9wIgIBYGVw4zGHBml/qTFbexrofXW6Gu4noGxrOwQ==
+victory-vendor@^38.1.1:
+  version "38.2.1"
+  resolved "https://registry.yarnpkg.com/victory-vendor/-/victory-vendor-38.2.1.tgz#ad667b07ba0f6a5968fbd15fb49bf3a248fb75ff"
+  integrity sha512-AMD64YCnyRqgt5h8eGSgUgUcixKyS2mwb2cTbcrUvyuyn3I+tBloZIOtTN+yc2T4jLfy+GwydNGcRkGMOTeBpQ==
   dependencies:
     "@types/d3-array" "^3.0.3"
     "@types/d3-ease" "^3.0.0"
