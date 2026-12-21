@@ -38,7 +38,7 @@
     "@tailwindcss/forms": "^0.5.11",
     "@tailwindcss/typography": "^0.5.20",
     "@types/node": "^26.6.12",
-    "@types/plotly.js": "^3.0.15",
+    "@types/plotly.js": "^3.0.16",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@types/react-plotly.js": "^2.6.4",

@@ -1440,10 +1440,10 @@
   dependencies:
     undici-types "~8.9.0"
 
-"@types/plotly.js@*", "@types/plotly.js@^3.0.15":
-  version "3.0.15"
-  resolved "https://registry.yarnpkg.com/@types/plotly.js/-/plotly.js-3.0.15.tgz#3d819f63578f8557ec78d210a898ce202e5d54ba"
-  integrity sha512-ftBxk2fB7BxxeMpT0IVEb/3HKpYTXO5nCdR5mGEz6gHpLd6GGRFxvDVoG1gpD/gBAgoN36KIyRflxCnOfWlskQ==
+"@types/plotly.js@*", "@types/plotly.js@^3.0.16":
+  version "3.0.16"
+  resolved "https://registry.yarnpkg.com/@types/plotly.js/-/plotly.js-3.0.16.tgz#c642736cd2e0a99e785caaffe7ed213752f585af"
+  integrity sha512-j8O1bHUtA8or5CtWrO2dDWQBRLHG5QY7fDSVaTlIUmJstnBDsILgqr3M3nd6BIxWjoycidkvNCWZvLu487hnsw==
 
 "@types/react-dom@^19":
   version "19.3.0"
