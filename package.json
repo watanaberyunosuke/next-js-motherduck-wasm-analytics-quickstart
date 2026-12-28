@@ -20,7 +20,7 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "core-js": "^3.52.0",
-    "lucide-react": "^1.94.0",
+    "lucide-react": "^1.96.0",
     "maplibre-gl": "^6.23.1",
     "next": "16.5.3",
     "plotly.js": "^4.3.1",
